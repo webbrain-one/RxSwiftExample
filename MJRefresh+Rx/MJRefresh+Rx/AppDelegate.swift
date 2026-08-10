@@ -20,9 +20,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         window?.backgroundColor = .white
         window?.makeKeyAndVisible()
         
-        let reator = ViewControllerReactor()
+        let reactor = ViewControllerReactor()
         let vc = ViewController()
-        vc.reactor = reator
+        vc.reactor = reactor
         window?.rootViewController = UINavigationController(rootViewController: vc)
         
         return true
